@@ -1,0 +1,2 @@
+# Nova uses only Python's standard library.
+# No pip installation required.

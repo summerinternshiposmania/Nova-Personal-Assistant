@@ -1,0 +1,43 @@
+NOVA - PERSONAL ASSISTANT
+================================================
+Welcome! I can help you manage tasks, save notes,
+calculate, plan study sessions, and stay organized.
+Type 'help' for commands or 'exit' to quit.
+
+You: hello
+Nova: Hello! I'm Nova. What can I help you with today?
+
+You: add task Finish Python assignment
+Nova: Task added: Finish Python assignment
+
+You: add task Revise mathematics
+Nova: Task added: Revise mathematics
+
+You: show tasks
+
+--- YOUR TASKS ---
+1. Finish Python assignment [Pending]
+2. Revise mathematics [Pending]
+
+You: complete task 1
+Nova: Completed: Finish Python assignment — well done!
+
+You: task stats
+
+--- TASK STATISTICS ---
+Total: 2 | Completed: 1 | Pending: 1
+Completion: 50.0%
+
+You: note Project submission is Friday
+Nova: Note saved for this session.
+
+You: show notes
+
+--- YOUR NOTES ---
+1. Project submission is Friday
+
+You: calculate (45 + 15) * 2
+Nova: Result: 120
+
+You: exit
+Nova: Goodbye! Thanks for using Nova. Have a great day!

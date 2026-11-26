@@ -1,0 +1,12 @@
+hello
+add task Finish Python assignment
+add task Revise mathematics
+show tasks
+complete task 1
+task stats
+note Project submission is Friday
+show notes
+calculate (45 + 15) * 2
+study tips
+daily plan
+exit
